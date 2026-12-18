@@ -5,7 +5,7 @@
 
 ## ▶️ 在线玩（本仓库 Pages，HTTPS，摄像头可用）
 
-**入口**：https://cheeee00.github.io/gesture-3d-christmas-tree/
+**入口**：https://orange0323.github.io/gesture-3d-christmas-tree/
 
 ## 💻 本地运行
 
